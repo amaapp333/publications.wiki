@@ -4,12 +4,7 @@
   <!-- # AMPHTML ad -->
   <!-- The ad unit serves an AMPHTML ad profiting from the optimized AMPHTML ad delivery. -->
 
-  <amp-ad data-slot="/30497360/a4a/a4a_native" height="250" type="doubleclick" width="300"></amp-ad>
 
-  <h2 class="p1">Regular Ad</h2>
-
-  <!-- # Regular Ad -->
-  <!-- This ad unit serves a regular ad. -->
   
   
   
